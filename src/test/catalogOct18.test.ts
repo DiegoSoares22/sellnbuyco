@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("November 29 catalog updates", () => {
+  it("removes the Water Taoist P1 388 BP listing", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-88")).toBe(false);
+  });
+});
+
 describe("November 27 catalog updates", () => {
   it("prices the beginner-friendly Lv 119 account at 25k CPs with 0 Jail", () => {
     const account = ACCOUNTS.find((listing) => listing.id === "acc-152");

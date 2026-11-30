@@ -10,7 +10,6 @@ import pirataImg from "@/assets/pirata.jpg";
 import ninjaArtemis451bpImg from "@/assets/ninja-artemis-451bp.jpg";
 import archerTigerP7Img from "@/assets/archer-tiger-p7.jpg";
 import waterDuchess458bpImg from "@/assets/water-duchess-458bp.jpg";
-import fireorwaterImg from "@/assets/fireorwater.png";
 
 import sellWaterMaxArchiveImg from "@/assets/sell-water-max-archive.png";
 
@@ -1260,50 +1259,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Rune Points: 90.800 (Stage Bonus HP +2200, P-Atk +1000, M-Atk +1600, Break +15.00%, Anti-Brk +15.00%, Imm +10.00%)",
           "Skills: Stone Cracker Lv.36, Cold Moon Lv.16, Thorn Cutter Lv.49",
           "Excelente base pronta para evolução ou conta de suporte/PvP",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-88",
-    title: "Water Taoist P1 — 388 BP — 14k CPs",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: fireorwaterImg,
-    className: "Taoist",
-    prices: [{ label: "Preço", value: "14k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_Water_TaoistP1",
-          "388 BP | Perfection 382",
-          "Preço: 14k CPs",
-          "Noble Rank: Earl (Donation: 11.929.000.000)",
-          "Rune Points: 160.200 (Heaven Max)",
-          "Skill: StarChain (Water) 500% DMG/s",
-        ],
-      },
-      {
-        title: "Atributos & Magia",
-        items: [
-          "HP: 75.289 | Magic: 5.600",
-          "Attack: 18.798 ~ 18.803 | Defense: 21.031",
-          "M-Attack: 61.079 | M-Defense: 7.619",
-          "Final P-Attack: +10.364 | Final M-Attack: +6.864",
-          "Final P-Damage: +11.454 | Final M-Damage: +6.129",
-          "P-Strike: 87.60% | Block: 30.00%",
-          "Break: 140.5% | Anti-break: 133.6% | M-Strike: 71.20%",
-          "Immunity: 179.52% | Penetration: 29.00%",
-          "Resistências: Metal 80 / Wood 80 / Water 80 / Fire 80",
-        ],
-      },
-      {
-        title: "Runas & Sub-Classes",
-        items: [
-          "Rune Points: 160.200 (Stage Bonus HP +3700, P-Atk +1500, M-Atk +2600, Imm +12.00%)",
-          "Skill StarChain (Water) Maximizada",
-          "Sub-Classes: P9 (0%), P7 (100%), P7 (100%), P4 (100%), P4 (100%)",
         ],
       },
     ],
