@@ -40,6 +40,7 @@ import archerIniciantesP3Img from "@/assets/archer-iniciantes-p3.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import ninjaInicianteLv119Img from "@/assets/ninja-iniciante-lv119.webp";
+import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
 
 
 export interface AccountListing {
@@ -54,6 +55,49 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    id: "acc-153",
+    title: "Fire para iniciantes — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: fireIniciantesP1Lv109Img,
+    className: "Taoist",
+    prices: [{ label: "Preço", value: "10k CPs" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 109 Sacred_Star_Fire_TaoistP1 · Servidor [Light]",
+          "Earl (Donation: 12.458.000.000)",
+          "Rune Points: 158.700 · Perfection 384",
+          "BP 357 · StarChain (Fire) Heaven/Max",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 75.281 · Magic 8.090 · Attack 19.092–19.241 · Defense 17.673",
+          "M-Attack 70.256 · M-Defense 7.247 · M-Attack 180%",
+          "Break 150,1% · Anti-break 87,1% · P-Strike 85,60% · M-Strike 72,70%",
+          "Immunity 197,52% · Block 30% · Penetration 29% · Blessed 51%",
+          "Final P-Attack 10.364 · Final M-Attack 7.164",
+          "Resistências: Metal 80 · Wood 80 · Water 80 · Fire 80",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Set completo +12 · Talismãs +12 · 2 sockets",
+          "Steed +12 Spitfire · 26.900 Points · Lineage 12",
+          "Runas principais em Max · Recognition 95% · 35%",
+          "Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 1.600 · Break / Anti-Brk 15%",
+          "Chi: Dragon 93 · Phoenix 59 · Tiger 93 · Turtle 88 (400 pts)",
+          "Runas vermelhas: BurningSky · Comprehension · Pitching · FrostArrows · Assassin",
+        ],
+      },
+    ],
+  },
   {
     id: "acc-152",
     title: "Account boa p/ iniciante — Lv 119 — 0 Jail",

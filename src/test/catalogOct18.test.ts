@@ -5,6 +5,13 @@ describe("November 29 catalog updates", () => {
   it("removes the Water Taoist P1 388 BP listing", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-88")).toBe(false);
   });
+
+  it("prices the beginner-friendly Fire Taoist at 10k CPs with 0 Jail", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-153");
+    expect(account?.prices[0]?.value).toBe("10k CPs");
+    expect(account?.title).toBe("Fire para iniciantes — 0 Jail");
+    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
+  });
 });
 
 describe("November 27 catalog updates", () => {
