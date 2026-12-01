@@ -25,3 +25,4 @@
 - [x] Add "Perfect Water c/ 4 credit runes — 0 Jail" (acc-150) at 130k CPs and verify the card and image in the preview.
 - [x] Replace the image of "Death Pirate 488 BP — 1 Jail" (acc-83) and change its price to 340k CPs; verify in the preview.
 - [x] Add "Ninja p/ iniciante — 0 Jail" (acc-151, A combinar) and verify the card and image in the preview.
+- [x] Remove "Ninja c/ Heavenwonders (1x Epic weapon) — 0 Jail" (acc-144) and its orphan image; verify in the preview.
