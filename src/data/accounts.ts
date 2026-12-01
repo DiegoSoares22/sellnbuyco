@@ -31,7 +31,6 @@ import archer2EpicsWeapon1CreditRuneImg from "@/assets/archer-2-epics-weapon-1-c
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
 import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
 import ninja4IdealRunesP4Img from "@/assets/ninja-4-ideal-runes-p4.jpg";
-import ninjaHeavenwondersEpicP1Img from "@/assets/ninja-heavenwonders-epic-p1.jpg";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
@@ -421,46 +420,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Gates Lv.9 · Outer Gates 20 Heavenl / 21 Mighty / 20 Cosmic · Mythsoul 648",
           "Recognition: 100% · 95% · 60%",
           "Sub-Classes: P9 100% · P8 100% · P8 100% · P7 100%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-144",
-    title: "Ninja c/ Heavenwonders (1x Epic weapon) — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaHeavenwondersEpicP1Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "25k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP1",
-          "Heaven's Wonder (Bloodline Sigil Lv.9)",
-          "1x Epic weapon: LegendDemonScythe (+12) · P7 ScytheSoul",
-          "Rune Points: 193.800",
-          "Earl (Donation: 50.652.000.000)",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 75.320 · Attack 51.726–55.221 · Defense 31.210",
-          "Break 240,4% · P-Strike 116,90% · Immunity 210,60%",
-          "Anti-break 59,8% · Block 30% · Blessed 57% · Detoxication 72%",
-          "Final P-Attack 11.966 · Final P-Damage 12.304",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Runas principais em Max · Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 2.600 · P-Stk / M-Stk / Imm 12% · Break / Anti-Brk 15%",
-          "Outer Gates 20 Heavenl / 20 Mighty / 20 Cosmic",
-          "Sub-Classes: P7 100% · P7 100% · P6 100% · P6 100%",
         ],
       },
     ],

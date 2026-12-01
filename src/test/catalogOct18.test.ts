@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("December 1 catalog updates", () => {
+  it("removes the one-epic-weapon Heavenwonders ninja", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-144")).toBe(false);
+    expect(ACCOUNTS.some((account) => account.title.includes("Ninja c/ Heavenwonders (1x Epic weapon)"))).toBe(false);
+  });
+});
+
 describe("November 29 catalog updates", () => {
   it("removes the Water Taoist P1 388 BP listing", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-88")).toBe(false);
