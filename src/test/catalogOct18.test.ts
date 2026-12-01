@@ -2,9 +2,10 @@ import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
 describe("December 1 catalog updates", () => {
-  it("removes the one-epic-weapon Heavenwonders ninja", () => {
+  it("removes the one-epic-weapon Heavenwonders ninja while keeping the other Heavenwonders listings", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-144")).toBe(false);
     expect(ACCOUNTS.some((account) => account.title.includes("Ninja c/ Heavenwonders (1x Epic weapon)"))).toBe(false);
+    expect(ACCOUNTS.filter((account) => /heavenwonders/i.test(account.title)).length).toBeGreaterThan(0);
   });
 });
 
