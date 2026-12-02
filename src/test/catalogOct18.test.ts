@@ -1,6 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("December 2 catalog removals", () => {
+  it("removes the negotiable Ninja w/ Heavenwonders listing", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-135")).toBe(false);
+  });
+
+  it("removes the 35k Ninja/Warrior/Pirate four-ideal-runes listing", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-143")).toBe(false);
+  });
+});
+
 describe("December 1 catalog updates", () => {
   it("removes the one-epic-weapon Heavenwonders ninja while keeping the other Heavenwonders listings", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-144")).toBe(false);
@@ -80,11 +90,6 @@ describe("November 22 catalog updates", () => {
     expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
   });
 
-  it("keeps the earlier Heavenwonders listing negotiable", () => {
-    const account = ACCOUNTS.find((listing) => listing.id === "acc-135");
-    expect(account?.prices[0]?.value).toBe("A combinar");
-    expect(account?.title).toBe("Ninja w/ Heavenwonders — 0 Jail");
-  });
 });
 
 describe("November 6 catalog updates", () => {

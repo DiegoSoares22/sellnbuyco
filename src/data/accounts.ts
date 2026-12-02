@@ -23,14 +23,12 @@ import waterTaoistSnowWhite467bpImg from "@/assets/water-taoist-snowwhite-467bp.
 import waterTaoistVolcanoLv140Img from "@/assets/water-taoist-volcano-lv140.webp";
 import warriorSunshineP5Img from "@/assets/warrior-sunshine-p5.png";
 import archerSunshineP1Img from "@/assets/archer-sunshine-p1.png";
-import ninjaHeavenwondersP2Img from "@/assets/ninja-heavenwonders-p2.png";
 import ninjaHeavenwonders38kImg from "@/assets/ninja-heavenwonders-38k.webp";
 import ninjaConquerorBladeImg from "@/assets/ninja-conqueror-blade.webp";
 import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp";
 import archer2EpicsWeapon1CreditRuneImg from "@/assets/archer-2-epics-weapon-1-credit-rune.webp";
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
 import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
-import ninja4IdealRunesP4Img from "@/assets/ninja-4-ideal-runes-p4.jpg";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
@@ -425,46 +423,6 @@ export const ACCOUNTS: AccountListing[] = [
     ],
   },
   {
-    id: "acc-143",
-    title: "Ninja/Warrior/Pirate 4 ideal runes & bom donate — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninja4IdealRunesP4Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "35k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP4",
-          "4 runas Ideal | Mythsoul 648",
-          "Rune Points: 279.700",
-          "Duchess (Donation: 78.341.000.100 — Ranking 44)",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 76.331 · Attack 51.484–54.830 · Defense 31.736",
-          "Break 118,5% · P-Strike 246,50% · Immunity 216,20%",
-          "Anti-break 58,1% · Block 30% · Blessed 41% · Detoxication 72%",
-          "Final P-Attack 11.929 · Final P-Damage 11.208",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Runas principais em Max · Stage Bonus: HP 4.200 · P-Atk 2.300 · M-Atk 3.600 · P-Stk / M-Stk / Imm / Break / Anti-Brk 15%",
-          "SENSE Lv.7 · ARMED Lv.3 · OVERLORD Lv.3",
-          "Recognition: 90% · 40%",
-          "Sub-Classes: P9 100% · P9 100% · P9 100% · P8 100%",
-        ],
-      },
-    ],
-  },
-  {
     id: "acc-142",
     title: "Perfect Break Account — 0 Jail",
     badge: "NOVO",
@@ -784,44 +742,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Runas principais em Max",
           "Chi: Dragon Lv.54 · Phoenix Lv.81 · Turtle Lv.69 (Study Chi)",
           "Recognition: 60%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-135",
-    title: "Ninja w/ Heavenwonders — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaHeavenwondersP2Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "A combinar" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP2 (Fu Seeker)",
-          "457 BP | Mythsoul 648",
-          "Rune Points: 198.700",
-          "Heavenwonders",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 78.609 · Attack 53.572–56.918 · Defense 33.871",
-          "Break 263,2% · P-Strike 118,50% · Immunity 217,40%",
-          "Flame Ninja: Total Score 81.000 (Grade 15, Talent 4)",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Full set +12 com P-Souls",
-          "Runas principais em Max",
-          "Chi: Turtle Lv.99 · Tiger Lv.99 · Dragon Lv.99 · Phoenix Lv.94 (2.296.793 Chi Pts)",
-          "Recognition: 95% · 80%",
         ],
       },
     ],
