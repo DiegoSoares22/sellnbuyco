@@ -16,7 +16,6 @@ import sellWaterMaxArchiveImg from "@/assets/sell-water-max-archive.png";
 
 import topWaterArchivesFullImg from "@/assets/top-water-archives-full.jpg";
 import waterFire12kImg from "@/assets/water-fire-12k.png";
-import archerEpicOriginsImg from "@/assets/archer-epic-origins.png";
 import archerBreak0JailImg from "@/assets/archer-break-0jail.png";
 import archer1IdealRuneImg from "@/assets/archer-1-ideal-rune-lv140.webp";
 import waterTaoistSnowWhite467bpImg from "@/assets/water-taoist-snowwhite-467bp.webp";
@@ -910,59 +909,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Set completo +12 com bênção -7% dano",
           "Talismãs +12 (refino 8/8)",
           "Steeds: P9 100% · P7 100% (x2) · P6 100% (x2) · P5 0% · P4 0% · P3 0% (x2)",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-101",
-    title: "Archer epic c/ runa creditada [Servidor Origins/ApeMount]",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: archerEpicOriginsImg,
-    className: "Archer",
-    prices: [{ label: "Preço", value: "A combinar" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Archer epic com runa creditada (Ideal Collection)",
-          "Servidor Origins / ApeMount",
-          "Preço: A combinar",
-          "Lv. 140 ArcherMasterP2 (Superman)",
-          "B.P.: 407",
-          "Rune Points: 164.500 (runas principais em Max)",
-          "Perfection: 536",
-          "Equipamento Solar Steel +12 (B) — 1-handed Weapon",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP: 69.492 | Magic: 1.692",
-          "Attack: 47.070 ~ 51.698 | Defense: 27.070",
-          "M-Attack: 20.208 | M-Defense: 5.939",
-          "Dodge: 104 | Agility: 1.073 | Accuracy: 876",
-          "Hit Rate: 210% | M-Det: 362% | P-Det: 621%",
-          "Final P-Attack: +9.728 | Final M-Attack: +6.307",
-          "Final P-Damage: +9.798 | Final M-Damage: +5.743",
-          "P-Strike: 255.43% | Block: 11.00% | Break: 361.4%",
-          "Anti-Break: 68.0% | M-Strike: 43.28%",
-          "Immunity: 236.30% | Penetration: 15.00% | Detoxication: 72%",
-          "Fury: 20% | Lucky Strike: 7.00%",
-          "Resistências: Metal 80 / Wood 80 / Water 80",
-        ],
-      },
-      {
-        title: "Runas & Stage Bonus",
-        items: [
-          "Main: Sharpness +9 (Max) | Judgment +9 (Max) | BloodFeast +9 (Max)",
-          "Healer +9 (Max) | XPBooster +9 (Max) | UniversalShield +9 (Max)",
-          "Miracle Touch +8 | Conqueror's Blade +9 (Max) | Tortoise Breaker +9 (Max)",
-          "Ideal Collection desbloqueada — runa creditada",
-          "Stage Bonus: HP 3.700 | P-Atk 15.00 | M-Atk 2.600",
-          "P-Stk 12.00% | M-Stk 10.00% | Imm 12.00%",
-          "Break 15.00% | Anti-Brk 15.00%",
         ],
       },
     ],

@@ -7,6 +7,13 @@ describe("December 3 catalog removals", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-134")).toBe(false);
     expect(ACCOUNTS.some((account) => /sunshine/i.test(account.title))).toBe(false);
   });
+
+  it("removes the Archer epic credited-rune listing from Origins/ApeMount", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-101")).toBe(false);
+    expect(
+      ACCOUNTS.some((account) => /origins\/apemount/i.test(account.title)),
+    ).toBe(false);
+  });
 });
 
 describe("December 2 catalog removals", () => {
