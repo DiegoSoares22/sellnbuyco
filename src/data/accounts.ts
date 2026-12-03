@@ -21,8 +21,6 @@ import archerBreak0JailImg from "@/assets/archer-break-0jail.png";
 import archer1IdealRuneImg from "@/assets/archer-1-ideal-rune-lv140.webp";
 import waterTaoistSnowWhite467bpImg from "@/assets/water-taoist-snowwhite-467bp.webp";
 import waterTaoistVolcanoLv140Img from "@/assets/water-taoist-volcano-lv140.webp";
-import warriorSunshineP5Img from "@/assets/warrior-sunshine-p5.png";
-import archerSunshineP1Img from "@/assets/archer-sunshine-p1.png";
 import ninjaHeavenwonders38kImg from "@/assets/ninja-heavenwonders-38k.webp";
 import ninjaConquerorBladeImg from "@/assets/ninja-conqueror-blade.webp";
 import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp";
@@ -666,82 +664,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Tortoise set no equipamento alternativo",
           "Astredge: Viodragon Club (ChaoticDance Lv.4) · Love Forever (EternalWarsoul Lv.3)",
           "Relíquia: Beads of Calm Sea — 7.296 Pts",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-133",
-    title: "Warrior Sacred Star P5 — Servidor Sunshine — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: warriorSunshineP5Img,
-    className: "Warrior",
-    prices: [{ label: "Preço", value: "4k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 SacredSeaWarriorP5 (servidor Sunshine)",
-          "402 BP | Mythsoul 239",
-          "Noble Rank: Countess (Donation: 5.077.000.000)",
-          "Rune Points: 108.700",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 74.094 · Attack 45.440–46.922 · Defense 30.267",
-          "Break 112,4% · P-Strike 204,54% · Immunity 202,64%",
-          "Cosmic 20 · Mighty 20 · Heavenl 23",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Full set +12 com P-Souls",
-          "Runas principais em Max",
-          "Chi: Dragon Lv.45 · Phoenix Lv.29 · Turtle Lv.26 (Study Chi)",
-          "Recognition: 70%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-134",
-    title: "Archer Sacred Star P1 — Servidor Sunshine — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: archerSunshineP1Img,
-    className: "Archer",
-    prices: [{ label: "Preço", value: "4k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 SacredSeaArcherP1 (servidor Sunshine)",
-          "399 BP | Mythsoul 170",
-          "Noble Rank: Countess (Donation: 4.746.000.000)",
-          "Rune Points: 83.900",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 75.278 · Attack 40.420–41.729 · Defense 19.360",
-          "Break 232,9% · P-Strike 105,60% · Immunity 169,16%",
-          "Stone Cracker Lv.15 · Thorn Cutter Lv.33",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Full set +12 com P-Souls",
-          "Runas principais em Max",
-          "Chi: Dragon Lv.54 · Phoenix Lv.81 · Turtle Lv.69 (Study Chi)",
-          "Recognition: 60%",
         ],
       },
     ],

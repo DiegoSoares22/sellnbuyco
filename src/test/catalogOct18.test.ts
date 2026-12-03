@@ -1,6 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("December 3 catalog removals", () => {
+  it("removes the two Sunshine server listings", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-133")).toBe(false);
+    expect(ACCOUNTS.some((account) => account.id === "acc-134")).toBe(false);
+    expect(ACCOUNTS.some((account) => /sunshine/i.test(account.title))).toBe(false);
+  });
+});
+
 describe("December 2 catalog removals", () => {
   it("removes the negotiable Ninja w/ Heavenwonders listing", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-135")).toBe(false);

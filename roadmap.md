@@ -28,3 +28,4 @@
 - [x] Remove "Ninja c/ Heavenwonders (1x Epic weapon) — 0 Jail" (acc-144) and its orphan image; verify in the preview.
 
 - [x] Remove acc-135 and acc-143 as requested; verify absence in the catalog and detail pages.
+- [x] Remove acc-133 and acc-134 (Warrior/Archer Sacred Star — Servidor Sunshine) and their orphan images; verify in the preview.
