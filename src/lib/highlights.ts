@@ -2,10 +2,11 @@ import type { AccountListing } from "@/data/accounts";
 
 // Ordem de preferência: o que mais diz sobre a conta em poucas letras
 const PATTERNS: [RegExp, (m: RegExpMatchArray) => string][] = [
-  [/\b(\d{3})\s*BP\b|B\.P\.:\s*(\d{3})/i, (m) => `${m[1] ?? m[2]} BP`],
-  [/Rune Points:?\s*([\d.]+)/i, (m) => `Rune Points ${m[1]}`],
+  // [ \t] e não \s: sem isso o número da linha de cima ("Perfection 648") grudava no "BP" da de baixo
+  [/\b(\d{3})[ \t]*BP\b|B\.P\.:[ \t]*(\d{3})/i, (m) => `${m[1] ?? m[2]} BP`],
+  [/Rune Points:?[ \t]*([\d.]+)/i, (m) => `Rune Points ${m[1]}`],
   // Perfection da conta (dados antigos chamavam de "Mythsoul"); aceita "648 Perfection" também
-  [/(?:Perfection|Myth\s?soul):?\s*(\d+)|(\d{3})\s*Perfection/i, (m) => `Perfection ${m[1] ?? m[2]}`],
+  [/(?:Perfection|Myth[ \t]?soul):?[ \t]*(\d+)|(\d{3})[ \t]*Perfection/i, (m) => `Perfection ${m[1] ?? m[2]}`],
 ];
 
 /**

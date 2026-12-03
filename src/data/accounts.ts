@@ -35,6 +35,7 @@ import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.w
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import ninjaInicianteLv119Img from "@/assets/ninja-iniciante-lv119.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
+import ninjaDecenteIniciantesP2Img from "@/assets/ninja-decente-iniciantes-p2-lv140.webp";
 
 
 export interface AccountListing {
@@ -50,6 +51,49 @@ export interface AccountListing {
 
 export const ACCOUNTS: AccountListing[] = [
   {
+    id: "acc-154",
+    title: "Ninja decente para iniciantes — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: ninjaDecenteIniciantesP2Img,
+    className: "Ninja",
+    prices: [{ label: "Preço", value: "20k CPs" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 140 Sacred_Star_NinjaP2 · Servidor [Light]",
+          "Countess (Donation: 26.197.000.001)",
+          "Rune Points: 189.400 · Perfection 648",
+          "389 BP · Ninpo Score 38.471",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 75.174 · Magic 800 · Attack 44.017–46.508 · Defense 22.102",
+          "M-Attack 23.379 · M-Defense 7.074 · Agility 1.062 · Accuracy 246",
+          "Break 240,3% · Anti-break 58,1% · P-Strike 100,60% · M-Strike 47,20%",
+          "Immunity 210,95% · Block 30% · Penetration 15% · Blessed 57%",
+          "Final P-Attack 10.712 · Final M-Attack 6.864",
+          "Resistências: Metal 80 · Wood 80 · Water 80 · Fire 80",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Set completo +12 · Steed +12 · 2 super gemas",
+          "Arma: LegendMonsterSaber +12 (Nobunaga's Crackin Claw) · Perfection 39.375",
+          "2 sockets DragonGem Attack +15% · Clan Draco (Rage)",
+          "Runas: Assassin · Comprehension · Pitching · FrostArrows · BurningSky · Tide Trap",
+          "Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 2.600 · Break / Anti-Brk 15%",
+          "Chi 400 pts: Dragon 99 · Phoenix 99 · Turtle 99 · Tiger 85",
+        ],
+      },
+    ],
+  },
+  {
     id: "acc-153",
     title: "Fire para iniciantes — 0 Jail",
     badge: "NOVO",
@@ -64,7 +108,7 @@ export const ACCOUNTS: AccountListing[] = [
           "Lv. 109 Sacred_Star_Fire_TaoistP1 · Servidor [Light]",
           "Earl (Donation: 12.458.000.000)",
           "Rune Points: 158.700 · Perfection 384",
-          "BP 357 · StarChain (Fire) Heaven/Max",
+          "357 BP · StarChain (Fire) Heaven/Max",
           "0 Jail",
         ],
       },

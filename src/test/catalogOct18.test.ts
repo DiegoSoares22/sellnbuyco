@@ -124,3 +124,13 @@ describe("November 6 catalog updates", () => {
     }
   });
 });
+describe("December 3 afternoon catalog updates", () => {
+  it("lists the beginner ninja at 20k CPs with 0 Jail", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-154");
+    expect(account?.title).toBe("Ninja decente para iniciantes — 0 Jail");
+    expect(account?.prices[0]?.value).toBe("20k CPs");
+    expect(account?.className).toBe("Ninja");
+    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
+    expect(account?.image).toContain("ninja-decente-iniciantes-p2-lv140");
+  });
+});
