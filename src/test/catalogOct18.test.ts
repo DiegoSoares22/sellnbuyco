@@ -107,6 +107,14 @@ describe("December 8 catalog updates", () => {
     expect(account?.className).toBe("Ninja");
     expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
   });
+
+  it("prices the hw/stun ninja with 1 ideal at 45k CPs with 0 Jail", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-156");
+    expect(account?.title).toBe("Ninja hw/stun c/ 1 ideal — 0 Jail");
+    expect(account?.prices[0]?.value).toBe("45k CPs");
+    expect(account?.className).toBe("Ninja");
+    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
+  });
 });
 
 describe("November 22 catalog updates", () => {

@@ -33,6 +33,7 @@ import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.w
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
+import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
 
 
 export interface AccountListing {
@@ -47,6 +48,52 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    id: "acc-156",
+    title: "Ninja hw/stun c/ 1 ideal — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: ninjaHwStun1IdealImg,
+    className: "Ninja",
+    prices: [{ label: "Preço", value: "45k CPs" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 140 Sacred_Star_NinjaP5 · Starrider · Servidor [DragonWar_EU]",
+          "424 BP · Mythsoul 648",
+          "Rune Points: 262.200 · Ninpo Score 46.915",
+          "12 runas equipadas em Max · 1 runa ideal",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 79.352 · Magic 1.200 · Attack 54.512–57.858 · Defense 32.720",
+          "M-Attack 24.394 · M-Defense 8.287 · Agility 1.073 · Dodge 105",
+          "P-Strike 106,80% · Break 274,3% · Anti-break 62,6% · M-Strike 47,50%",
+          "Immunity 223,50% · Block 30% · Penetration 15% · Blessed 57%",
+          "Final P-Attack 11.509 · Final M-Attack 8.418 · Final P-Damage 12.279",
+          "Parry 7% · Lucky Strike 7% · Detoxication 72% · Dash Rate 1,50%",
+          "Accuracy 248 · Attack 210% · M-Def 118% · Resistências 80",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Set completo +12 · Perfection 9 · 2 sockets em cada peça",
+          "Steed +12 · 4 acessórios +12 · 4 relíquias equipadas",
+          "12 runas em Max no diagrama · inventário com 15 runas em Max",
+          "Cultivate: P8 100% · P7 100% · P5 100% · P9 0%",
+          "Ninja Sprint: 8 gates em Lv.9 · Ninpo Score 46.915",
+          "Sigils: 4 em MAX · +8 · +6 · +6 · +5 · +4 (página 1/2)",
+          "Recognition: Viodragon Club · Love Forever · Heart Lock 90%",
+          "Warlord Spear 15% · recurso de moeda ninja 305",
+        ],
+      },
+    ],
+  },
   {
     id: "acc-155",
     title: "Perfect strike/counter ninja — 0 Jail",
