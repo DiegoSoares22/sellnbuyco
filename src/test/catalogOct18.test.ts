@@ -1,6 +1,18 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("December 7 catalog removals", () => {
+  it.each([
+    ["acc-154", "Ninja decente para iniciantes — 0 Jail"],
+    ["acc-152", "Account boa p/ iniciante — Lv 119 — 0 Jail"],
+    ["acc-148", "Ninja p/ iniciantes — 0 Jail"],
+    ["acc-139", "Archer c/ 2 epics weapon | 1 credit rune — 0 Jail"],
+  ])("removes %s and its exact title", (id, title) => {
+    expect(ACCOUNTS.some((account) => account.id === id)).toBe(false);
+    expect(ACCOUNTS.some((account) => account.title === title)).toBe(false);
+  });
+});
+
 describe("December 3 catalog removals", () => {
   it("removes the two Sunshine server listings", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-133")).toBe(false);
@@ -47,15 +59,6 @@ describe("November 29 catalog updates", () => {
   });
 });
 
-describe("November 27 catalog updates", () => {
-  it("prices the beginner-friendly Lv 119 account at 25k CPs with 0 Jail", () => {
-    const account = ACCOUNTS.find((listing) => listing.id === "acc-152");
-    expect(account?.prices[0]?.value).toBe("25k CPs");
-    expect(account?.title).toBe("Account boa p/ iniciante — Lv 119 — 0 Jail");
-    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
-  });
-});
-
 describe("October 18 catalog updates", () => {
   it.each([
     ["acc-125", "90k CPs"],
@@ -84,9 +87,8 @@ describe("October 18 catalog updates", () => {
 });
 
 describe("November 23 catalog updates", () => {
-  it("removes the requested Archer while preserving the other two-epic listing", () => {
+  it("removes the requested Archer listing", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-137")).toBe(false);
-    expect(ACCOUNTS.some((account) => account.id === "acc-139")).toBe(true);
   });
   it("prices the HolyGrail ninja with and without unbound runes", () => {
     const account = ACCOUNTS.find((listing) => listing.id === "acc-141");
@@ -122,15 +124,5 @@ describe("November 6 catalog updates", () => {
       expect(items.some((item) => /jail/i.test(item))).toBe(false);
       expect(account?.className).toBe("Taoist");
     }
-  });
-});
-describe("December 3 afternoon catalog updates", () => {
-  it("lists the beginner ninja at 20k CPs with 0 Jail", () => {
-    const account = ACCOUNTS.find((listing) => listing.id === "acc-154");
-    expect(account?.title).toBe("Ninja decente para iniciantes — 0 Jail");
-    expect(account?.prices[0]?.value).toBe("20k CPs");
-    expect(account?.className).toBe("Ninja");
-    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
-    expect(account?.image).toContain("ninja-decente-iniciantes-p2-lv140");
   });
 });

@@ -23,19 +23,15 @@ import waterTaoistVolcanoLv140Img from "@/assets/water-taoist-volcano-lv140.webp
 import ninjaHeavenwonders38kImg from "@/assets/ninja-heavenwonders-38k.webp";
 import ninjaConquerorBladeImg from "@/assets/ninja-conqueror-blade.webp";
 import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp";
-import archer2EpicsWeapon1CreditRuneImg from "@/assets/archer-2-epics-weapon-1-credit-rune.webp";
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
 import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
-import ninjaIniciantesP1Lv109Img from "@/assets/ninja-iniciantes-p1-lv109.webp";
 import archerIniciantesP3Img from "@/assets/archer-iniciantes-p3.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
-import ninjaInicianteLv119Img from "@/assets/ninja-iniciante-lv119.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
-import ninjaDecenteIniciantesP2Img from "@/assets/ninja-decente-iniciantes-p2-lv140.webp";
 
 
 export interface AccountListing {
@@ -50,49 +46,6 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
-  {
-    id: "acc-154",
-    title: "Ninja decente para iniciantes — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaDecenteIniciantesP2Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "20k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP2 · Servidor [Light]",
-          "Countess (Donation: 26.197.000.001)",
-          "Rune Points: 189.400 · Perfection 648",
-          "389 BP · Ninpo Score 38.471",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 75.174 · Magic 800 · Attack 44.017–46.508 · Defense 22.102",
-          "M-Attack 23.379 · M-Defense 7.074 · Agility 1.062 · Accuracy 246",
-          "Break 240,3% · Anti-break 58,1% · P-Strike 100,60% · M-Strike 47,20%",
-          "Immunity 210,95% · Block 30% · Penetration 15% · Blessed 57%",
-          "Final P-Attack 10.712 · Final M-Attack 6.864",
-          "Resistências: Metal 80 · Wood 80 · Water 80 · Fire 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Set completo +12 · Steed +12 · 2 super gemas",
-          "Arma: LegendMonsterSaber +12 (Nobunaga's Crackin Claw) · Perfection 39.375",
-          "2 sockets DragonGem Attack +15% · Clan Draco (Rage)",
-          "Runas: Assassin · Comprehension · Pitching · FrostArrows · BurningSky · Tide Trap",
-          "Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 2.600 · Break / Anti-Brk 15%",
-          "Chi 400 pts: Dragon 99 · Phoenix 99 · Turtle 99 · Tiger 85",
-        ],
-      },
-    ],
-  },
   {
     id: "acc-153",
     title: "Fire para iniciantes — 0 Jail",
@@ -132,47 +85,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 1.600 · Break / Anti-Brk 15%",
           "Chi: Dragon 93 · Phoenix 59 · Tiger 93 · Turtle 88 (400 pts)",
           "Runas vermelhas: BurningSky · Comprehension · Pitching · FrostArrows · Assassin",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-152",
-    title: "Account boa p/ iniciante — Lv 119 — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaInicianteLv119Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "25k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 119 NinjaMasterP5 · Servidor [Honor]",
-          "Earl (Donation: 10.653.000.000)",
-          "Rune Points: 147.700 · Mythsoul 396",
-          "Ninpo Score 25.193 · VIP 6",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 69.685 · Attack 44.588–48.087 · Defense 25.964",
-          "M-Attack 21.780 · M-Defense 7.220 · Magic 1.200",
-          "Break 74,7% · P-Strike 234,10% · Immunity 105,10%",
-          "Anti-break 297,7% · Block 30% · Blessed 55% · Detoxication 72%",
-          "Final P-Attack 11.869 · Final P-Damage 12.169",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Set completo +12 · Talismãs +12 · 3 sockets",
-          "Runas principais em Max · Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 1.600 · Break / Anti-Brk 15%",
-          "Gates: Dawn 6 · Rest 7 · Pain 5 · View 5 · Death 6 · Sigils Lv.9",
-          "Recognition 90% · 15%",
-          "Eonspirits: P8 100% · P7 100% ×3 · P6 100% ×2 · P5 100% ×3",
         ],
       },
     ],
@@ -294,46 +206,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Runas principais em Max · Recognition: 95% · 80%",
           "Inner Power: Superb Manual · Violet Glow · Divine North Skill · Essence of Yin",
           "Chi: Stone Cracker Lv.46 · Cold Moon Lv.27 · Thorn Cutter Max",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-148",
-    title: "Ninja p/ iniciantes — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaIniciantesP1Lv109Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "9k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 109 Sacred_Star_NinjaP1",
-          "Rune Points: 173.900 | Mythsoul 545",
-          "LegendSkyHammer (+12) e SacredSkyHammer (+12) · P7 1-handedSoul",
-          "Divine North Skill (A): Perfect",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 75.180 · Attack 43.748–46.218 · Defense 18.462",
-          "Break 265,5% · P-Strike 111,60% · Immunity 224,65%",
-          "Anti-break 58,2% · Block 30% · Blessed 57% · Detoxication 72%",
-          "Final P-Attack 10.412 · Final P-Damage 10.489",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Runas principais em Max · Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 2.600 · P-Stk / Imm 12% · Break / Anti-Brk 15%",
-          "Inner Power: Superb Manual · Violet Glow · Divine North Skill · Essence of Yin",
-          "Chi: Stone Cracker Lv.24 · Cold Moon Lv.7 · Thorn Cutter Lv.39",
-          "Steed +11 (Lineage Level 11) · Viodragon Club Recognition 55%",
         ],
       },
     ],
@@ -590,45 +462,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Chi: Turtle Lv.99 · Tiger Lv.99 · Dragon Lv.99 · Phoenix Lv.94 (2.296.793 Chi Pts)",
           "Selos: Fire / Water / Earth / Wind / Lightning (vários em MAX)",
           "Recognition: 95% · 80%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-139",
-    title: "Archer c/ 2 epics weapon | 1 credit rune — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: archer2EpicsWeapon1CreditRuneImg,
-    className: "Archer",
-    prices: [{ label: "Preço", value: "25k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 SacredSkyArcherP2 (servidor FatalBlow)",
-          "2 Epic weapons | 1 Credit Rune",
-          "388 BP | Mythsoul 361 | Rune Points: 154.400",
-          "Noble Rank: King (Contribution: 19.414.999.998)",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 78.723 · Attack 48.167–50.959 · Defense 19.332",
-          "Break 86,5% · P-Strike 227,40% · Immunity 208,10%",
-          "Anti-break 59,9% · Blessed 57% · Detoxication 72%",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Full set +12 com P-Souls e gemas",
-          "Runas principais em Max",
-          "Talismãs +12: Fan · Tower · Riding Crop",
-          "Talentos: Stone Cracker Lv.55 · Thorn Cutter Lv.36 · Dragonhowl Lv.31 · Bloodlust Lv.40",
-          "Asas de fogo equipadas",
         ],
       },
     ],
