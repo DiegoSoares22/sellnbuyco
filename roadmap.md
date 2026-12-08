@@ -32,3 +32,4 @@
 - [x] Remove "Archer epic c/ runa creditada [Servidor Origins/ApeMount]" (acc-101) and its orphan image; verify in the preview.
 - [x] Add "Ninja decente para iniciantes — 0 Jail" (acc-154) at 20k CPs and verify the card, image and price in the preview.
 - [x] Remove acc-154, acc-152, acc-148 and acc-139 and their orphan images; verify absence, detail pages and remaining images in the preview.
+- [x] Add "Perfect strike/counter ninja — 0 Jail" (acc-155) at 800k CPs and verify the card, image and price in the preview.

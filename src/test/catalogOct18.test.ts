@@ -99,6 +99,16 @@ describe("November 23 catalog updates", () => {
   });
 });
 
+describe("December 8 catalog updates", () => {
+  it("prices the perfect strike/counter ninja at 800k CPs with 0 Jail", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-155");
+    expect(account?.title).toBe("Perfect strike/counter ninja — 0 Jail");
+    expect(account?.prices[0]?.value).toBe("800k CPs");
+    expect(account?.className).toBe("Ninja");
+    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
+  });
+});
+
 describe("November 22 catalog updates", () => {
   it("prices the new HeavenWonders ninja at 38k CPs with 0 Jail", () => {
     const account = ACCOUNTS.find((listing) => listing.id === "acc-140");

@@ -32,6 +32,7 @@ import archerIniciantesP3Img from "@/assets/archer-iniciantes-p3.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
+import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 
 
 export interface AccountListing {
@@ -46,6 +47,53 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    id: "acc-155",
+    title: "Perfect strike/counter ninja — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: ninjaPerfectStrikeCounterP8Img,
+    className: "Ninja",
+    prices: [{ label: "Preço", value: "800k CPs" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 140 Sacred_Star_NinjaP8 · Mythsoul 648",
+          "Prince · Ranking 4 (Donation: 327.281.222.219)",
+          "Rune Points: 464.600 · Synergized 4.529 Pts",
+          "P-Strike 299,80% · Anti-break 289,5%",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 94.199 · Magic 1.600 · Attack 63.788–67.494 · Defense 37.648",
+          "M-Attack 30.423 · M-Defense 9.967 · Agility 1.073 · Dodge 114",
+          "P-Strike 299,80% · Break 103,2% · Anti-break 289,5% · M-Strike 68,00%",
+          "Immunity 150,21% · Block 30% · Penetration 15% · Blessed 57%",
+          "Final P-Attack 14.474 · Final M-Attack 10.851 · Final P-Damage 15.697",
+          "Parry 9% · Lucky Strike 8% · Detoxication 72% · Dash Rate 750%",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Set completo +12 · Arma com 2 sockets: ThunderGem + GloryGem",
+          "Talismãs +12: LegendHeavenFan · LegendStarTower · LegendRidingCrop",
+          "Steed +12 Spotted · Lineage 12 · Lineage 945.928",
+          "Runas +9 em Max: XP Devourer · Supreme Armor · Invincible Resolve",
+          "Cosmic Balance · Unbreakable · Tortoise Predator · Battle Reaper",
+          "Honed Soul · Indestructible Balance · HP 12.000 · P-Stk 25% · Break 25%",
+          "Sense: 34 Heavenly · 31 Mighty · 31 Cosmic · Lv.9 ARMED e OVERLORD 95%",
+          "Relíquia [Loyal Firmness] ImperialTripodVessel · Max HP +613",
+          "Perfection: P9 100% · P8 100% · P7 100% · P6 100%",
+          "Chi: 8 gates em 10.000 · 4.948 · 992",
+        ],
+      },
+    ],
+  },
   {
     id: "acc-153",
     title: "Fire para iniciantes — 0 Jail",
