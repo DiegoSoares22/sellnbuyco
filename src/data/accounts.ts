@@ -28,7 +28,6 @@ import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
-import archerIniciantesP3Img from "@/assets/archer-iniciantes-p3.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
@@ -261,46 +260,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Outer Gates 20 Heavenl / 20 Mighty / 20 Cosmic · Recognition: 90% · 90% · 25%",
           "Steed +12 (Blazehoof · Lineage 7.707)",
           "Sub-Classes: P8 100% · P8 100% · P7 100% · P7 100%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-149",
-    title: "Decent Archer p/ iniciantes — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: archerIniciantesP3Img,
-    className: "Archer",
-    prices: [{ label: "Preço", value: "16k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_ArcherP3",
-          "Rune Points: 184.500 | Mythsoul 648",
-          "Huntress Artemis (P9 Celestial Archer)",
-          "Contribution: 13.455.000.000",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 86.497 · Attack 50.035–51.344 · Defense 28.603",
-          "Break 258,8% · P-Strike 115,30% · Immunity 222,90%",
-          "Anti-break 58,7% · Block 30% · Blessed 49% · Detoxication 72%",
-          "Final P-Attack 10.214 · Final P-Damage 10.254",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "LegendArchonWand (+8) · P6 WandSoul · LegendMoonHeadgear (+12) · P7 HeadgearSoul",
-          "Runas principais em Max · Recognition: 95% · 80%",
-          "Inner Power: Superb Manual · Violet Glow · Divine North Skill · Essence of Yin",
-          "Chi: Stone Cracker Lv.46 · Cold Moon Lv.27 · Thorn Cutter Max",
         ],
       },
     ],

@@ -99,6 +99,15 @@ describe("November 23 catalog updates", () => {
   });
 });
 
+describe("December 9 catalog removals", () => {
+  it("removes the decent beginner Archer listing", () => {
+    expect(ACCOUNTS.some((account) => account.id === "acc-149")).toBe(false);
+    expect(
+      ACCOUNTS.some((account) => account.title === "Decent Archer p/ iniciantes — 0 Jail"),
+    ).toBe(false);
+  });
+});
+
 describe("December 8 catalog updates", () => {
   it("prices the perfect strike/counter ninja at 800k CPs with 0 Jail", () => {
     const account = ACCOUNTS.find((listing) => listing.id === "acc-155");

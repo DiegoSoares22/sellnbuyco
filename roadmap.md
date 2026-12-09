@@ -34,3 +34,4 @@
 - [x] Remove acc-154, acc-152, acc-148 and acc-139 and their orphan images; verify absence, detail pages and remaining images in the preview.
 - [x] Add "Perfect strike/counter ninja — 0 Jail" (acc-155) at 800k CPs and verify the card, image and price in the preview.
 - [x] Add "Ninja hw/stun c/ 1 ideal — 0 Jail" (acc-156) at 45k CPs and verify the card, image and detail page in the preview.
+- [x] Remove "Decent Archer p/ iniciantes — 0 Jail" (acc-149) and its orphan image; verify in the preview.
