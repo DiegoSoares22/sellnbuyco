@@ -1,6 +1,19 @@
 import { describe, expect, it } from "vitest";
 import { ACCOUNTS } from "@/data/accounts";
 
+describe("December 13 catalog updates", () => {
+  it("lists Perfect pirate with a negotiable price", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-157");
+    expect(account?.prices).toEqual([{ label: "Preço", value: "A combinar" }]);
+    expect(account?.className).toBe("Pirata");
+  });
+
+  it("records 0 Jail for Perfect pirate", () => {
+    const account = ACCOUNTS.find((listing) => listing.id === "acc-157");
+    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
+  });
+});
+
 describe("December 7 catalog removals", () => {
   it.each([
     ["acc-154", "Ninja decente para iniciantes — 0 Jail"],

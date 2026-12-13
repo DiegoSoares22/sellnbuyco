@@ -33,6 +33,7 @@ import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
+import perfectPirateAsset from "@/assets/perfect-pirate.webp.asset.json";
 
 
 export interface AccountListing {
@@ -47,6 +48,50 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    id: "acc-157",
+    title: "Perfect pirate — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: perfectPirateAsset.url,
+    className: "Pirata",
+    prices: [{ label: "Preço", value: "A combinar" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 140 Ghost Pirate",
+          "Rune Points: 396.500",
+          "Princess · Ranking 10 · Donation: 88.009.999.996",
+          "P-Strike 275,50% · Immunity 243,41%",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 92.033 · Magic 1.500 · Attack 64.274–67.677 · Defense 33.051",
+          "M-Attack 27.788 · M-Defense 8.778 · Dodge 110 · Agility 1.149 · Accuracy 264",
+          "P-Strike 275,50% · Break 131,6% · Anti-break 71,2% · M-Strike 60,50%",
+          "Immunity 243,41% · Block 30% · Penetration 15% · Blessed 57%",
+          "Final P-Attack 14.032 · Final M-Attack 9.612 · Final P-Damage 16.222 · Final M-Damage 9.645",
+          "Attack 210% · M-Def 124% · Detoxication 72% · Parry 7% · Lucky Strike 7%",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Inventário com equipamentos unbound e runas em Max",
+          "Recognition: 20% · 90% · 95% · 95%",
+          "Stone Cracker Max · Cold Moon Lv.37 · Thorn Cutter Max",
+          "Outer Gates: 20 Mighty · 20 Cosmic · 20 Heavenly",
+          "P9 Celestial Archer 100% · P7 Immortal Oath 100% · P7 Celestial Taoist 100% · P7 Indestructible Warrior 100%",
+          "Total Points: 2.755.252 · VIP 6",
+        ],
+      },
+    ],
+  },
   {
     id: "acc-156",
     title: "Ninja hw/stun c/ 1 ideal — 0 Jail",
