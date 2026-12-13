@@ -37,3 +37,5 @@
 - [x] Remove "Decent Archer p/ iniciantes — 0 Jail" (acc-149) and its orphan image; verify in the preview.
 
 - [x] Add "Perfect pirate — 0 Jail" (A combinar) with the uploaded screenshot and verify the catalog and detail page.
+
+- [x] Fix Perfect pirate screenshot loading and verify the card, preview, detail page and enlarged image.

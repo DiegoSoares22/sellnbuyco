@@ -33,7 +33,7 @@ import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
-import perfectPirateAsset from "@/assets/perfect-pirate.webp.asset.json";
+import perfectPirateImg from "@/assets/perfect-pirate.webp";
 
 
 export interface AccountListing {
@@ -53,7 +53,7 @@ export const ACCOUNTS: AccountListing[] = [
     title: "Perfect pirate — 0 Jail",
     badge: "NOVO",
     badgeColor: "bg-emerald-500",
-    image: perfectPirateAsset.url,
+    image: perfectPirateImg,
     className: "Pirata",
     prices: [{ label: "Preço", value: "A combinar" }],
     sections: [
