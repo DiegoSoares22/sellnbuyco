@@ -133,10 +133,10 @@ describe("December 8 catalog updates", () => {
     expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
   });
 
-  it("prices the hw/stun ninja with 1 ideal at 45k CPs with 0 Jail", () => {
+  it("prices the resubmitted hw/stun ninja with 1 ideal as negotiable with 0 Jail", () => {
     const account = ACCOUNTS.find((listing) => listing.id === "acc-156");
     expect(account?.title).toBe("Ninja hw/stun c/ 1 ideal — 0 Jail");
-    expect(account?.prices[0]?.value).toBe("45k CPs");
+    expect(account?.prices[0]?.value).toBe("A negociar");
     expect(account?.className).toBe("Ninja");
     expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
   });
@@ -167,5 +167,24 @@ describe("November 6 catalog updates", () => {
       expect(items.some((item) => /jail/i.test(item))).toBe(false);
       expect(account?.className).toBe("Taoist");
     }
+  });
+});
+
+
+describe("December 15 submitted accounts", () => {
+  it.each([
+    ["acc-158", "Taoist", "0 Jail"],
+    ["acc-159", "Ninja", "0 Jail"],
+    ["acc-160", "Taoist", "0 Jail"],
+    ["acc-161", "Ninja", "1 Jail"],
+    ["acc-156", "Ninja", "0 Jail"],
+    ["acc-162", "Ninja", "0 Jail"],
+    ["acc-163", "Ninja", "0 Jail"],
+  ])("lists %s with its confirmed negotiable price, class and Jail", (id, className, jail) => {
+    const matches = ACCOUNTS.filter((account) => account.id === id);
+    expect(matches).toHaveLength(1);
+    expect(matches[0].prices).toEqual([{ label: "Preço", value: "A negociar" }]);
+    expect(matches[0].className).toBe(className);
+    expect(matches[0].sections.flatMap((section) => section.items)).toContain(jail);
   });
 });

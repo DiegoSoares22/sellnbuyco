@@ -31,6 +31,13 @@ import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
 import perfectPirateImg from "@/assets/perfect-pirate.webp";
+import fireTaoist280400Img from "@/assets/fire-taoist-280400.webp";
+import ninjaP3259200Img from "@/assets/ninja-p3-259200.webp";
+import waterTaoistP9108500Img from "@/assets/water-taoist-p9-108500.webp";
+import ninjaHolygrail381100Img from "@/assets/ninja-holygrail-381100.webp";
+import ninja213600Img from "@/assets/ninja-213600.webp";
+import ninjaLv119216900Img from "@/assets/ninja-lv119-216900.webp";
+
 
 
 export interface AccountListing {
@@ -45,6 +52,315 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    "id": "acc-158",
+    "title": "Fire Taoist — 280k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": fireTaoist280400Img,
+    "className": "Taoist",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Flame Fire Taoist · Mr. Popularity",
+          "390 BP · Mythsoul 648",
+          "Rune Points: 280.400",
+          "Donation: 37.089.350.999",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 85.169 · Attack 21.166–21.488 · Defense 25.933",
+          "M-Attack 91.122 · M-Defense 10.494",
+          "P-Strike 51,50% · M-Strike 90,60% · Break 128,0%",
+          "Anti-break 58,8% · Immunity 241,80% · Blessed 54%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Inner Power: Super Manual · Violet Glow · Divine North Skill em Perfect",
+          "Viodragon Club 95% · Love Forever 70%",
+          "Steed +12 · Lineage 12 · My Potency: 857.420"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-159",
+    "title": "Ninja Sacred Star P3 — 259k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": ninjaP3259200Img,
+    "className": "Ninja",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Sacred_Star_NinjaP3 · Superman",
+          "405 BP · Mythsoul 648",
+          "Rune Points: 259.200 · Ninpo Score: 42.059",
+          "Duke · Ranking 20 · Donation: 57.719.100.001",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 82.531 · Attack 57.247–60.953 · Defense 32.305",
+          "P-Strike 108,60% · Break 274,9% · Anti-break 58,9%",
+          "Immunity 229,90% · M-Strike 48,00% · Blessed 57%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Viodragon Club 90% · Love Forever 75%",
+          "Ninja Sprint: gates em Lv.9 · Ninpo Score: 42.059",
+          "LegendSkyHammer +12 · LegendMoonHeadgear +12 · LegendDragonRing +12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-160",
+    "title": "Water Taoist P9 — 108k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": waterTaoistP9108500Img,
+    "className": "Taoist",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 SacredSeaWaterTaoistP9 · Mr. Zein AhmeD",
+          "403 BP · Mythsoul 341",
+          "Rune Points: 108.500",
+          "Countess · Donation: 10.472.000.000",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 75.345 · Attack 16.982–17.175 · Defense 20.031",
+          "M-Attack 26.398 · M-Defense 7.452",
+          "P-Strike 95,90% · Break 48,6% · Anti-break 271,5%",
+          "M-Strike 66,30% · Immunity 209,80% · Blessed 49%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas em Max e em evolução",
+          "Chi: Tiger 400 · Dragon 400 · Phoenix 399",
+          "Cultivate: P8 100% · P4 100% · P5 100%",
+          "StarChain (Water) em Max"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-161",
+    "title": "HolyGrail Ninja — 16 runas amarelas creditadas — 1 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": ninjaHolygrail381100Img,
+    "className": "Ninja",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Sacred_Star_NinjaP8 · HolyGrail",
+          "Rune Points: 381.100 · Ninpo Score: 43.271",
+          "Princess · Ranking 5 · Donation: 236.720.555.546",
+          "16 runas amarelas creditadas · Todas as runas azuis",
+          "1 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 88.886 · Attack 62.677–66.383 · Defense 32.345",
+          "P-Strike 241,88% · Break 154,7% · Anti-break 87,1%",
+          "Immunity 266,70% · M-Strike 62,20% · Blessed 57%",
+          "Perfect chi: break/on retreat"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "16x Yellow credit runes, incluindo a runa exclusiva Transmute II",
+          "3x Resonances concluídas · Runas equipadas em Max",
+          "Outer Gates: Heavenly 31 · Mighty 31 · Cosmic 32",
+          "Stone Cracker Max · Thorn Cutter Max",
+          "Viodragon Club · LegendSkyHammer +12 · LegendMoonHeadgear +12"
+        ]
+      }
+    ]
+  },
+  {
+    id: "acc-156",
+    title: "Ninja hw/stun c/ 1 ideal — 0 Jail",
+    badge: "NOVO",
+    badgeColor: "bg-emerald-500",
+    image: ninjaHwStun1IdealImg,
+    className: "Ninja",
+    prices: [{ label: "Preço", value: "A negociar" }],
+    sections: [
+      {
+        title: "Destaques",
+        items: [
+          "Lv. 140 Sacred_Star_NinjaP5 · Starrider · Servidor [DragonWar_EU]",
+          "424 BP · Mythsoul 648",
+          "Rune Points: 262.200 · Ninpo Score 46.915",
+          "12 runas equipadas em Max · 1 runa ideal",
+          "0 Jail",
+        ],
+      },
+      {
+        title: "Atributos & Combate",
+        items: [
+          "HP 79.352 · Magic 1.200 · Attack 54.512–57.858 · Defense 32.720",
+          "M-Attack 24.394 · M-Defense 8.287 · Agility 1.073 · Dodge 105",
+          "P-Strike 106,80% · Break 274,3% · Anti-break 62,6% · M-Strike 47,50%",
+          "Immunity 223,50% · Block 30% · Penetration 15% · Blessed 57%",
+          "Final P-Attack 11.509 · Final M-Attack 8.418 · Final P-Damage 12.279",
+          "Parry 7% · Lucky Strike 7% · Detoxication 72% · Dash Rate 1,50%",
+          "Accuracy 248 · Attack 210% · M-Def 118% · Resistências 80",
+        ],
+      },
+      {
+        title: "Equipamentos, Runas & Progressão",
+        items: [
+          "Set completo +12 · Perfection 9 · 2 sockets em cada peça",
+          "Steed +12 · 4 acessórios +12 · 4 relíquias equipadas",
+          "12 runas em Max no diagrama · inventário com 15 runas em Max",
+          "Cultivate: P8 100% · P7 100% · P5 100% · P9 0%",
+          "Ninja Sprint: 8 gates em Lv.9 · Ninpo Score 46.915",
+          "Sigils: 4 em MAX · +8 · +6 · +6 · +5 · +4 (página 1/2)",
+          "Recognition: Viodragon Club · Love Forever · Heart Lock 90%",
+          "Warlord Spear 15% · recurso de moeda ninja 305",
+        ],
+      },
+    ],
+  },
+  {
+    "id": "acc-162",
+    "title": "Ninja c/ Heart Lock — 213k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": ninja213600Img,
+    "className": "Ninja",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Ninja · Rune Points: 213.600",
+          "Ninpo Score: 40.658",
+          "Duke · Ranking 35 · Donation: 25.009.000.001",
+          "Heart Lock 75% · Viodragon Club 90% · Love Forever 90%",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "Chi: Tiger 400 · Dragon 400 · Phoenix 400 · Turtle 400",
+          "Jiang Hu com 9 estágios em Ultra",
+          "Ninja Sprint: gates em Lv.9"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Runas equipadas em Max · Equipamentos +12",
+          "Sigils: Infinite Mist Lv.9 · Slash Sigil (Flash) Lv.9",
+          "Inner Power: Super Manual · Violet Glow · Divine North Skill",
+          "Cultivate: P0 100% · P6 100% · P7 100%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-163",
+    "title": "Ninja Master P7 — Lv 119 — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": ninjaLv119216900Img,
+    "className": "Ninja",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 119 NinjaMasterP7 · Servidor SnowWhite",
+          "Rune Points: 216.900 · Ninpo Score: 35.348",
+          "Mythsoul 648 · Duke · Ranking 36",
+          "Donation: 43.102.000.000",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 75.007 · Attack 45.722–49.640 · Defense 26.180",
+          "P-Strike 263,30% · Break 90,2% · Anti-break 313,7%",
+          "M-Strike 47,60% · Immunity 132,30% · Blessed 57%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Viodragon Club 95% · Love Forever 90% · Heart Lock 85%",
+          "Outer Gates: Heavenly 18 · Mighty 17 · Cosmic 15",
+          "Ninja Sprint: gates em Lv.9 · Starry Featherfall",
+          "Cultivate: P9 100% · P7 100% · P8 100%"
+        ]
+      }
+    ]
+  },
   {
     id: "acc-157",
     title: "Perfect pirate — 0 Jail",
@@ -85,52 +401,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Outer Gates: 20 Mighty · 20 Cosmic · 20 Heavenly",
           "P9 Celestial Archer 100% · P7 Immortal Oath 100% · P7 Celestial Taoist 100% · P7 Indestructible Warrior 100%",
           "Total Points: 2.755.252 · VIP 6",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-156",
-    title: "Ninja hw/stun c/ 1 ideal — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaHwStun1IdealImg,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "45k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP5 · Starrider · Servidor [DragonWar_EU]",
-          "424 BP · Mythsoul 648",
-          "Rune Points: 262.200 · Ninpo Score 46.915",
-          "12 runas equipadas em Max · 1 runa ideal",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 79.352 · Magic 1.200 · Attack 54.512–57.858 · Defense 32.720",
-          "M-Attack 24.394 · M-Defense 8.287 · Agility 1.073 · Dodge 105",
-          "P-Strike 106,80% · Break 274,3% · Anti-break 62,6% · M-Strike 47,50%",
-          "Immunity 223,50% · Block 30% · Penetration 15% · Blessed 57%",
-          "Final P-Attack 11.509 · Final M-Attack 8.418 · Final P-Damage 12.279",
-          "Parry 7% · Lucky Strike 7% · Detoxication 72% · Dash Rate 1,50%",
-          "Accuracy 248 · Attack 210% · M-Def 118% · Resistências 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Set completo +12 · Perfection 9 · 2 sockets em cada peça",
-          "Steed +12 · 4 acessórios +12 · 4 relíquias equipadas",
-          "12 runas em Max no diagrama · inventário com 15 runas em Max",
-          "Cultivate: P8 100% · P7 100% · P5 100% · P9 0%",
-          "Ninja Sprint: 8 gates em Lv.9 · Ninpo Score 46.915",
-          "Sigils: 4 em MAX · +8 · +6 · +6 · +5 · +4 (página 1/2)",
-          "Recognition: Viodragon Club · Love Forever · Heart Lock 90%",
-          "Warlord Spear 15% · recurso de moeda ninja 305",
         ],
       },
     ],
