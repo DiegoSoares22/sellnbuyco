@@ -39,3 +39,5 @@
 - [x] Add "Perfect pirate — 0 Jail" (A combinar) with the uploaded screenshot and verify the catalog and detail page.
 
 - [x] Fix Perfect pirate screenshot loading and verify the card, preview, detail page and enlarged image.
+
+- [x] Remove "Fire para iniciantes — 0 Jail" (acc-153), "Ninja c/ Conqueror Blade — 0 Jail" (acc-136) and "Ninja Sacred Star P5 — 332k Rune Points — 41B Donation" (acc-126) with their orphan images; verify in the preview.

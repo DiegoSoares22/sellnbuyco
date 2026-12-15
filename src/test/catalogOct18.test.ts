@@ -59,23 +59,26 @@ describe("December 1 catalog updates", () => {
   });
 });
 
+describe("December 15 catalog removals", () => {
+  it.each([
+    ["acc-153", "Fire para iniciantes — 0 Jail"],
+    ["acc-136", "Ninja c/ Conqueror Blade — 0 Jail"],
+    ["acc-126", "Ninja Sacred Star P5 — 332k Rune Points — 41B Donation"],
+  ])("removes %s and its exact title", (id, title) => {
+    expect(ACCOUNTS.some((account) => account.id === id)).toBe(false);
+    expect(ACCOUNTS.some((account) => account.title === title)).toBe(false);
+  });
+});
+
 describe("November 29 catalog updates", () => {
   it("removes the Water Taoist P1 388 BP listing", () => {
     expect(ACCOUNTS.some((account) => account.id === "acc-88")).toBe(false);
-  });
-
-  it("prices the beginner-friendly Fire Taoist at 10k CPs with 0 Jail", () => {
-    const account = ACCOUNTS.find((listing) => listing.id === "acc-153");
-    expect(account?.prices[0]?.value).toBe("10k CPs");
-    expect(account?.title).toBe("Fire para iniciantes — 0 Jail");
-    expect(account?.sections.flatMap((section) => section.items)).toContain("0 Jail");
   });
 });
 
 describe("October 18 catalog updates", () => {
   it.each([
     ["acc-125", "90k CPs"],
-    ["acc-126", "130k CPs"],
     ["acc-129", "25k CPs"],
   ])("stores the confirmed price for %s", (id, price) => {
     expect(ACCOUNTS.find((account) => account.id === id)?.prices[0]?.value).toBe(price);

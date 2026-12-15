@@ -1,5 +1,4 @@
 import octoberAccount3Img from "@/assets/account-oct18-3.jpg";
-import octoberAccount4Img from "@/assets/account-oct18-4.jpg";
 import waterImg from "@/assets/water.jpg";
 import decenteWaterImg from "@/assets/decente-water.png";
 import waterIdealImg from "@/assets/water-ideal.png";
@@ -21,7 +20,6 @@ import archer1IdealRuneImg from "@/assets/archer-1-ideal-rune-lv140.webp";
 import waterTaoistSnowWhite467bpImg from "@/assets/water-taoist-snowwhite-467bp.webp";
 import waterTaoistVolcanoLv140Img from "@/assets/water-taoist-volcano-lv140.webp";
 import ninjaHeavenwonders38kImg from "@/assets/ninja-heavenwonders-38k.webp";
-import ninjaConquerorBladeImg from "@/assets/ninja-conqueror-blade.webp";
 import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp";
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
 import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
@@ -30,7 +28,6 @@ import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
-import fireIniciantesP1Lv109Img from "@/assets/fire-iniciantes-p1-lv109.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
 import perfectPirateImg from "@/assets/perfect-pirate.webp";
@@ -181,49 +178,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Relíquia [Loyal Firmness] ImperialTripodVessel · Max HP +613",
           "Perfection: P9 100% · P8 100% · P7 100% · P6 100%",
           "Chi: 8 gates em 10.000 · 4.948 · 992",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-153",
-    title: "Fire para iniciantes — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: fireIniciantesP1Lv109Img,
-    className: "Taoist",
-    prices: [{ label: "Preço", value: "10k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 109 Sacred_Star_Fire_TaoistP1 · Servidor [Light]",
-          "Earl (Donation: 12.458.000.000)",
-          "Rune Points: 158.700 · Perfection 384",
-          "357 BP · StarChain (Fire) Heaven/Max",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 75.281 · Magic 8.090 · Attack 19.092–19.241 · Defense 17.673",
-          "M-Attack 70.256 · M-Defense 7.247 · M-Attack 180%",
-          "Break 150,1% · Anti-break 87,1% · P-Strike 85,60% · M-Strike 72,70%",
-          "Immunity 197,52% · Block 30% · Penetration 29% · Blessed 51%",
-          "Final P-Attack 10.364 · Final M-Attack 7.164",
-          "Resistências: Metal 80 · Wood 80 · Water 80 · Fire 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Set completo +12 · Talismãs +12 · 2 sockets",
-          "Steed +12 Spitfire · 26.900 Points · Lineage 12",
-          "Runas principais em Max · Recognition 95% · 35%",
-          "Stage Bonus: HP 3.700 · P-Atk 1.500 · M-Atk 1.600 · Break / Anti-Brk 15%",
-          "Chi: Dragon 93 · Phoenix 59 · Tiger 93 · Turtle 88 (400 pts)",
-          "Runas vermelhas: BurningSky · Comprehension · Pitching · FrostArrows · Assassin",
         ],
       },
     ],
@@ -605,45 +559,6 @@ export const ACCOUNTS: AccountListing[] = [
     ],
   },
   {
-    id: "acc-136",
-    title: "Ninja c/ Conqueror Blade — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaConquerorBladeImg,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "A combinar" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP4 (servidor Storm)",
-          "416 BP | Mythsoul 648",
-          "Rune Points: 262.800",
-          "Conqueror Blade",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 79.550 · Attack 56.497–59.843 · Defense 32.163",
-          "Break 287,8% · P-Strike 117,60% · Immunity 229,30%",
-          "Anti-break 73,3% · Blessed 57%",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Full set +12 com P-Souls",
-          "Runas principais em Max · Stage Bonus completo",
-          "Tortoise set no equipamento alternativo",
-          "Astredge: Viodragon Club (ChaoticDance Lv.4) · Love Forever (EternalWarsoul Lv.3)",
-          "Relíquia: Beads of Calm Sea — 7.296 Pts",
-        ],
-      },
-    ],
-  },
-  {
     id: "acc-131",
     title: "Water Taoist P3 — 467 BP — SnowWhite",
     badge: "NOVO",
@@ -794,44 +709,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Chi: Lv.99 — 400",
           "Wings: Starry Featherfall · Phoenix Grace",
           "Archives Perfect: Superb Manual · Violet Glow · Divine North · The Essence of Star"
-        ]
-      }
-    ]
-  },
-  {
-    id: "acc-126",
-    title: "Ninja Sacred Star P5 — 332k Rune Points — 41B Donation",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: octoberAccount4Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "130k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP5",
-          "405 BP | Perfection 648",
-          "Donation: 41.474.000.000",
-          "Rune Points: 332.400",
-          "Ninpo Score: 44.714 (Ninja Sprint)"
-        ]
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP: 83.711 | Attack: 58.342 ~ 62.048",
-          "Break: 275.5% | Immunity: 237.13%"
-        ]
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Astredge: Heart Lock 75% · Love Forever 95% · Viodragon Club 90%",
-          "Wings: Starry Featherfall · Phoenix Grace · HolyWings",
-          "Thorn Cutter Max · Cold Moon Max · Stone Cracker Max",
-          "Jiang Hu: Cosmic 20 · Mighty 20 · Heaven 20",
-          "Runas principais em Max"
         ]
       }
     ]
