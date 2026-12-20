@@ -22,16 +22,13 @@ import waterTaoistVolcanoLv140Img from "@/assets/water-taoist-volcano-lv140.webp
 import ninjaHeavenwonders38kImg from "@/assets/ninja-heavenwonders-38k.webp";
 import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp";
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
-import ninjaPerfectBreakP8Img from "@/assets/ninja-perfect-break-p8.jpg";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
-import ninjaHwStun1IdealImg from "@/assets/ninja-hw-stun-1-ideal.webp";
 import perfectPirateImg from "@/assets/perfect-pirate.webp";
-import fireTaoist280400Img from "@/assets/fire-taoist-280400.webp";
 import ninjaP3259200Img from "@/assets/ninja-p3-259200.webp";
 import waterTaoistP9108500Img from "@/assets/water-taoist-p9-108500.webp";
 import ninjaHolygrail381100Img from "@/assets/ninja-holygrail-381100.webp";
@@ -52,50 +49,6 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
-  {
-    "id": "acc-158",
-    "title": "Fire Taoist — 280k Rune Points — 0 Jail",
-    "badge": "NOVO",
-    "badgeColor": "bg-emerald-500",
-    "image": fireTaoist280400Img,
-    "className": "Taoist",
-    "prices": [
-      {
-        "label": "Preço",
-        "value": "A negociar"
-      }
-    ],
-    "sections": [
-      {
-        "title": "Destaques",
-        "items": [
-          "Lv. 140 Flame Fire Taoist · Mr. Popularity",
-          "390 BP · Mythsoul 648",
-          "Rune Points: 280.400",
-          "Donation: 37.089.350.999",
-          "0 Jail"
-        ]
-      },
-      {
-        "title": "Atributos & Combate",
-        "items": [
-          "HP 85.169 · Attack 21.166–21.488 · Defense 25.933",
-          "M-Attack 91.122 · M-Defense 10.494",
-          "P-Strike 51,50% · M-Strike 90,60% · Break 128,0%",
-          "Anti-break 58,8% · Immunity 241,80% · Blessed 54%"
-        ]
-      },
-      {
-        "title": "Equipamentos, Runas & Progressão",
-        "items": [
-          "Equipamentos +12 · Runas equipadas em Max",
-          "Inner Power: Super Manual · Violet Glow · Divine North Skill em Perfect",
-          "Viodragon Club 95% · Love Forever 70%",
-          "Steed +12 · Lineage 12 · My Potency: 857.420"
-        ]
-      }
-    ]
-  },
   {
     "id": "acc-159",
     "title": "Ninja Sacred Star P3 — 259k Rune Points — 0 Jail",
@@ -227,52 +180,6 @@ export const ACCOUNTS: AccountListing[] = [
         ]
       }
     ]
-  },
-  {
-    id: "acc-156",
-    title: "Ninja hw/stun c/ 1 ideal — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaHwStun1IdealImg,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "A negociar" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP5 · Starrider · Servidor [DragonWar_EU]",
-          "424 BP · Mythsoul 648",
-          "Rune Points: 262.200 · Ninpo Score 46.915",
-          "12 runas equipadas em Max · 1 runa ideal",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 79.352 · Magic 1.200 · Attack 54.512–57.858 · Defense 32.720",
-          "M-Attack 24.394 · M-Defense 8.287 · Agility 1.073 · Dodge 105",
-          "P-Strike 106,80% · Break 274,3% · Anti-break 62,6% · M-Strike 47,50%",
-          "Immunity 223,50% · Block 30% · Penetration 15% · Blessed 57%",
-          "Final P-Attack 11.509 · Final M-Attack 8.418 · Final P-Damage 12.279",
-          "Parry 7% · Lucky Strike 7% · Detoxication 72% · Dash Rate 1,50%",
-          "Accuracy 248 · Attack 210% · M-Def 118% · Resistências 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Set completo +12 · Perfection 9 · 2 sockets em cada peça",
-          "Steed +12 · 4 acessórios +12 · 4 relíquias equipadas",
-          "12 runas em Max no diagrama · inventário com 15 runas em Max",
-          "Cultivate: P8 100% · P7 100% · P5 100% · P9 0%",
-          "Ninja Sprint: 8 gates em Lv.9 · Ninpo Score 46.915",
-          "Sigils: 4 em MAX · +8 · +6 · +6 · +5 · +4 (página 1/2)",
-          "Recognition: Viodragon Club · Love Forever · Heart Lock 90%",
-          "Warlord Spear 15% · recurso de moeda ninja 305",
-        ],
-      },
-    ],
   },
   {
     "id": "acc-162",
@@ -654,48 +561,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Gates Lv.9 · Outer Gates 20 Heavenl / 21 Mighty / 20 Cosmic · Mythsoul 648",
           "Recognition: 100% · 95% · 60%",
           "Sub-Classes: P9 100% · P8 100% · P8 100% · P7 100%",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-142",
-    title: "Perfect Break Account — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaPerfectBreakP8Img,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "270k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP8",
-          "Break 295,1% | Mythsoul 648",
-          "Rune Points: 353.500",
-          "Prince (Donation: 78.299.999.985 — Ranking 11)",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 86.824 · Attack 63.313–67.019 · Defense 33.908",
-          "Break 295,1% · P-Strike 118,70% · Immunity 272,40%",
-          "Anti-break 77,5% · Block 30% · Blessed 57% · Detoxication 72%",
-          "Final P-Attack 13.990 · Final P-Damage 15.068",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Runas principais em Max · Stage Bonus: HP 6.500 · P-Atk 4.000 · M-Atk 4.600 · P-Stk / M-Stk / Imm 18%",
-          "Relíquias +9: Supreme Armor · Honed Soul · Unbreakable · Battle Reaper",
-          "Ninpo Score: 49.944 · Gates Lv.9 · Outer Gates 20 Heavenl / 20 Mighty / 20 Cosmic",
-          "Recognition: 90% · 90% · 65%",
-          "Sub-Classes: P8 100% · P8 100% · P7 100% · P6 100%",
-          "Asas: Golden Papilio (Fancy) · VioletLightning · VioletCloudWing",
         ],
       },
     ],
