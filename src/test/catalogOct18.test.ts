@@ -205,7 +205,7 @@ describe("December 24 catalog removals", () => {
 describe("December 24 submitted accounts", () => {
   it.each([
     ["acc-164", "Archer", "224.400", "0 Jail"],
-    ["acc-165", "Ninja", "572.700", null],
+    ["acc-165", "Ninja", "572.700", "1 Jail"],
     ["acc-166", "Taoist", "260.900", "0 Jail"],
   ])("lists %s with its screenshot facts and negotiable price", (id, className, runePoints, jail) => {
     const matches = ACCOUNTS.filter((account) => account.id === id);

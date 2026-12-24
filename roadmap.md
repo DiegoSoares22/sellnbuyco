@@ -49,4 +49,4 @@
 - [x] Remove acc-151, acc-163 and acc-162 (Ninja p/ iniciante, Ninja Master P7 Lv 119, Ninja c/ Heart Lock 213k) with their orphan images; verify in the preview.
 
 - [x] Add the three December 24 screenshots (Archer 224.400, Dawn Ninja 572.700, Fire Taoist 260.900) and verify catalog, preview, detail and zoom.
-- [ ] Confirm the three prices and Dawn Ninja Jail with Diego; currently A negociar and Ninja Jail omitted pending answers.
+- [x] Confirm the three prices (A negociar) and the Dawn Ninja Jail (1 Jail) with Diego; verify in the preview.

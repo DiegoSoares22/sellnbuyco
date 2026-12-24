@@ -114,7 +114,8 @@ export const ACCOUNTS: AccountListing[] = [
           "Rune Points: 572.700 · Ninpo Score: 48.183",
           "King · Donation: 382.569.000.001",
           "36 runas amarelas creditadas · Todas as runas azuis",
-          "Mythsoul 648"
+          "Mythsoul 648",
+          "1 Jail"
         ]
       },
       {
