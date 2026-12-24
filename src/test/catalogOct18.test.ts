@@ -200,3 +200,21 @@ describe("December 24 catalog removals", () => {
     expect(ACCOUNTS.some((account) => account.title === title)).toBe(false);
   });
 });
+
+
+describe("December 24 submitted accounts", () => {
+  it.each([
+    ["acc-164", "Archer", "224.400", "0 Jail"],
+    ["acc-165", "Ninja", "572.700", null],
+    ["acc-166", "Taoist", "260.900", "0 Jail"],
+  ])("lists %s with its screenshot facts and negotiable price", (id, className, runePoints, jail) => {
+    const matches = ACCOUNTS.filter((account) => account.id === id);
+    expect(matches).toHaveLength(1);
+    expect(matches[0].className).toBe(className);
+    expect(matches[0].prices).toEqual([{ label: "Preço", value: "A negociar" }]);
+    const items = matches[0].sections.flatMap((section) => section.items);
+    expect(items.some((item) => item.includes(`Rune Points: ${runePoints}`))).toBe(true);
+    if (jail) expect(items).toContain(jail);
+    else expect(items.some((item) => /jail/i.test(item))).toBe(false);
+  });
+});

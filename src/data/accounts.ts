@@ -1,3 +1,6 @@
+import archerP3224400Asset from "@/assets/archer-p3-224400.png.asset.json";
+import ninjaDawn572700Asset from "@/assets/ninja-dawn-572700.png.asset.json";
+import fireTaoistP5260900Asset from "@/assets/fire-taoist-p5-260900.png.asset.json";
 import octoberAccount3Img from "@/assets/account-oct18-3.jpg";
 import waterImg from "@/assets/water.jpg";
 import decenteWaterImg from "@/assets/decente-water.png";
@@ -46,6 +49,140 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    "id": "acc-164",
+    "title": "Archer Sacred Star P3 — 224k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": archerP3224400Asset.url,
+    "className": "Archer",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Sacred_Star_ArcherP3",
+          "388 BP · Mythsoul 648",
+          "Rune Points: 224.400",
+          "Earl · Donation: 18.931.500.000",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 85.897 · Attack 50.518–51.827 · Defense 30.544",
+          "M-Attack 23.439 · M-Defense 12.212",
+          "P-Strike 228,00% · Break 136,8% · Anti-break 60,7%",
+          "M-Strike 47,60% · Immunity 223,00% · Blessed 56%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Recognition: 55% · 90%",
+          "Stone Cracker Lv.41 · Cold Moon Lv.20 · Thorn Cutter Lv.48",
+          "Cultivate: P9 17% · P6 100% · P8 100% · P6 100% · P7 100% · P8 100%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-165",
+    "title": "Dawn Ninja — 36 runas amarelas creditadas",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": ninjaDawn572700Asset.url,
+    "className": "Ninja",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Dawn Ninja",
+          "Rune Points: 572.700 · Ninpo Score: 48.183",
+          "King · Donation: 382.569.000.001",
+          "36 runas amarelas creditadas · Todas as runas azuis",
+          "Mythsoul 648"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 101.354 · Attack 67.549–71.255 · Defense 35.497",
+          "M-Attack 32.653 · M-Defense 9.413",
+          "P-Strike 304,90% · Break 110,7% · Anti-break 120,5%",
+          "M-Strike 75,40% · Immunity 292,80% · Blessed 57%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Steed +12 · Runas equipadas em Max",
+          "Dragonhowl Lv.32 · Bloodlust Lv.33 · Redcurse Lv.30",
+          "Stone Cracker Lv.54 · Cold Moon Lv.41 · Thorn Cutter Lv.43",
+          "Viodragon Club · Love Forever · Heart Lock · Warlord Spear",
+          "Ninja Sprint: gates em Lv.9"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-166",
+    "title": "Fire Taoist Sacred Star P5 — 260k Rune Points — 0 Jail",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": fireTaoistP5260900Asset.url,
+    "className": "Taoist",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Sacred_Star_Fire_TaoistP5",
+          "403 BP · Mythsoul 648",
+          "Rune Points: 260.900",
+          "Countess · Donation: 43.533.000.000",
+          "0 Jail"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 81.374 · Attack 21.186–21.508 · Defense 28.908",
+          "M-Attack 94.181 · M-Defense 10.520",
+          "P-Strike 101,60% · Break 145,0% · Anti-break 61,0%",
+          "M-Strike 85,60% · Immunity 243,30% · Blessed 55%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Equipamentos +12 · Runas equipadas em Max",
+          "Recognition: Viodragon Club 95% · Love Forever 90% · Heart Lock 35%",
+          "Outer Gates: Cosmic 20 · Heaven 20 · Mighty 21",
+          "StarChain (Fire) em Max",
+          "LegendUniversalLotus +12 · LegendTimeBacksword +12 · LegendFervorBag +12"
+        ]
+      }
+    ]
+  },
   {
     "id": "acc-159",
     "title": "Ninja Sacred Star P3 — 259k Rune Points — 0 Jail",
