@@ -169,8 +169,6 @@ describe("December 15 submitted accounts", () => {
     ["acc-159", "Ninja", "0 Jail"],
     ["acc-160", "Taoist", "0 Jail"],
     ["acc-161", "Ninja", "1 Jail"],
-    ["acc-162", "Ninja", "0 Jail"],
-    ["acc-163", "Ninja", "0 Jail"],
   ])("lists %s with its confirmed negotiable price, class and Jail", (id, className, jail) => {
     const matches = ACCOUNTS.filter((account) => account.id === id);
     expect(matches).toHaveLength(1);
@@ -186,6 +184,17 @@ describe("December 19 catalog removals", () => {
     ["acc-156", "Ninja hw/stun c/ 1 ideal — 0 Jail"],
     ["acc-142", "Perfect Break Account — 0 Jail"],
     ["acc-158", "Fire Taoist — 280k Rune Points — 0 Jail"],
+  ])("removes %s and its exact title", (id, title) => {
+    expect(ACCOUNTS.some((account) => account.id === id)).toBe(false);
+    expect(ACCOUNTS.some((account) => account.title === title)).toBe(false);
+  });
+});
+
+describe("December 24 catalog removals", () => {
+  it.each([
+    ["acc-151", "Ninja p/ iniciante — 0 Jail"],
+    ["acc-163", "Ninja Master P7 — Lv 119 — 0 Jail"],
+    ["acc-162", "Ninja c/ Heart Lock — 213k Rune Points — 0 Jail"],
   ])("removes %s and its exact title", (id, title) => {
     expect(ACCOUNTS.some((account) => account.id === id)).toBe(false);
     expect(ACCOUNTS.some((account) => account.title === title)).toBe(false);

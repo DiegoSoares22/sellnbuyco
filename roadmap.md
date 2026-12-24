@@ -45,3 +45,5 @@
 - [x] Add six new submitted accounts and update the matching hw/stun Ninja, all at A negociar; include confirmed 0 Jail for the 213.600 Ninja and verify all seven screenshots in catalog, preview, detail and zoom.
 
 - [x] Remove acc-156, acc-142 and acc-158 and their orphan images; verify catalog absence and detail pages.
+
+- [x] Remove acc-151, acc-163 and acc-162 (Ninja p/ iniciante, Ninja Master P7 Lv 119, Ninja c/ Heart Lock 213k) with their orphan images; verify in the preview.

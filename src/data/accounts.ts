@@ -26,14 +26,11 @@ import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
 import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
-import ninjaInicianteP3EarlImg from "@/assets/ninja-iniciante-p3-earl.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import perfectPirateImg from "@/assets/perfect-pirate.webp";
 import ninjaP3259200Img from "@/assets/ninja-p3-259200.webp";
 import waterTaoistP9108500Img from "@/assets/water-taoist-p9-108500.webp";
 import ninjaHolygrail381100Img from "@/assets/ninja-holygrail-381100.webp";
-import ninja213600Img from "@/assets/ninja-213600.webp";
-import ninjaLv119216900Img from "@/assets/ninja-lv119-216900.webp";
 
 
 
@@ -182,93 +179,6 @@ export const ACCOUNTS: AccountListing[] = [
     ]
   },
   {
-    "id": "acc-162",
-    "title": "Ninja c/ Heart Lock — 213k Rune Points — 0 Jail",
-    "badge": "NOVO",
-    "badgeColor": "bg-emerald-500",
-    "image": ninja213600Img,
-    "className": "Ninja",
-    "prices": [
-      {
-        "label": "Preço",
-        "value": "A negociar"
-      }
-    ],
-    "sections": [
-      {
-        "title": "Destaques",
-        "items": [
-          "Ninja · Rune Points: 213.600",
-          "Ninpo Score: 40.658",
-          "Duke · Ranking 35 · Donation: 25.009.000.001",
-          "Heart Lock 75% · Viodragon Club 90% · Love Forever 90%",
-          "0 Jail"
-        ]
-      },
-      {
-        "title": "Atributos & Combate",
-        "items": [
-          "Chi: Tiger 400 · Dragon 400 · Phoenix 400 · Turtle 400",
-          "Jiang Hu com 9 estágios em Ultra",
-          "Ninja Sprint: gates em Lv.9"
-        ]
-      },
-      {
-        "title": "Equipamentos, Runas & Progressão",
-        "items": [
-          "Runas equipadas em Max · Equipamentos +12",
-          "Sigils: Infinite Mist Lv.9 · Slash Sigil (Flash) Lv.9",
-          "Inner Power: Super Manual · Violet Glow · Divine North Skill",
-          "Cultivate: P0 100% · P6 100% · P7 100%"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "acc-163",
-    "title": "Ninja Master P7 — Lv 119 — 0 Jail",
-    "badge": "NOVO",
-    "badgeColor": "bg-emerald-500",
-    "image": ninjaLv119216900Img,
-    "className": "Ninja",
-    "prices": [
-      {
-        "label": "Preço",
-        "value": "A negociar"
-      }
-    ],
-    "sections": [
-      {
-        "title": "Destaques",
-        "items": [
-          "Lv. 119 NinjaMasterP7 · Servidor SnowWhite",
-          "Rune Points: 216.900 · Ninpo Score: 35.348",
-          "Mythsoul 648 · Duke · Ranking 36",
-          "Donation: 43.102.000.000",
-          "0 Jail"
-        ]
-      },
-      {
-        "title": "Atributos & Combate",
-        "items": [
-          "HP 75.007 · Attack 45.722–49.640 · Defense 26.180",
-          "P-Strike 263,30% · Break 90,2% · Anti-break 313,7%",
-          "M-Strike 47,60% · Immunity 132,30% · Blessed 57%"
-        ]
-      },
-      {
-        "title": "Equipamentos, Runas & Progressão",
-        "items": [
-          "Equipamentos +12 · Runas equipadas em Max",
-          "Viodragon Club 95% · Love Forever 90% · Heart Lock 85%",
-          "Outer Gates: Heavenly 18 · Mighty 17 · Cosmic 15",
-          "Ninja Sprint: gates em Lv.9 · Starry Featherfall",
-          "Cultivate: P9 100% · P7 100% · P8 100%"
-        ]
-      }
-    ]
-  },
-  {
     id: "acc-157",
     title: "Perfect pirate — 0 Jail",
     badge: "NOVO",
@@ -355,46 +265,6 @@ export const ACCOUNTS: AccountListing[] = [
           "Relíquia [Loyal Firmness] ImperialTripodVessel · Max HP +613",
           "Perfection: P9 100% · P8 100% · P7 100% · P6 100%",
           "Chi: 8 gates em 10.000 · 4.948 · 992",
-        ],
-      },
-    ],
-  },
-  {
-    id: "acc-151",
-    title: "Ninja p/ iniciante — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaInicianteP3EarlImg,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "A combinar" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP3",
-          "Rune Points: 192.800 · Ninpo Score 42.880",
-          "Earl (Donation: 23.692.089.994)",
-          "0 Jail",
-          "Preço: A combinar",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 76.874 · Attack 53.392–56.738 · Defense 25.696",
-          "Break 269,0% · P-Strike 107,60% · Immunity 213,97%",
-          "Anti-break 58,1% · Block 30% · Blessed 57% · Detoxication 72%",
-          "Final P-Attack 12.059 · Final P-Damage 12.705",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Runas principais em Max · Gates Lv.9",
-          "Viodragon Club Recognition 90% · Sphere Astredge Recognition 80%",
-          "Mighty Dragon 15 · Heavenly Tiger 19 · Cosmic Roc 15",
-          "Weapon Archives: Belt · Governor · Conception",
         ],
       },
     ],
