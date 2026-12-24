@@ -1,6 +1,6 @@
-import archerP3224400Asset from "@/assets/archer-p3-224400.png.asset.json";
-import ninjaDawn572700Asset from "@/assets/ninja-dawn-572700.png.asset.json";
-import fireTaoistP5260900Asset from "@/assets/fire-taoist-p5-260900.png.asset.json";
+import archerP3224400Img from "@/assets/archer-p3-224400.png";
+import ninjaDawn572700Img from "@/assets/ninja-dawn-572700.png";
+import fireTaoistP5260900Img from "@/assets/fire-taoist-p5-260900.png";
 import octoberAccount3Img from "@/assets/account-oct18-3.jpg";
 import waterImg from "@/assets/water.jpg";
 import decenteWaterImg from "@/assets/decente-water.png";
@@ -54,7 +54,7 @@ export const ACCOUNTS: AccountListing[] = [
     "title": "Archer Sacred Star P3 — 224k Rune Points — 0 Jail",
     "badge": "NOVO",
     "badgeColor": "bg-emerald-500",
-    "image": archerP3224400Asset.url,
+    "image": archerP3224400Img,
     "className": "Archer",
     "prices": [
       {
@@ -98,7 +98,7 @@ export const ACCOUNTS: AccountListing[] = [
     "title": "Dawn Ninja — 36 runas amarelas creditadas",
     "badge": "NOVO",
     "badgeColor": "bg-emerald-500",
-    "image": ninjaDawn572700Asset.url,
+    "image": ninjaDawn572700Img,
     "className": "Ninja",
     "prices": [
       {
@@ -144,7 +144,7 @@ export const ACCOUNTS: AccountListing[] = [
     "title": "Fire Taoist Sacred Star P5 — 260k Rune Points — 0 Jail",
     "badge": "NOVO",
     "badgeColor": "bg-emerald-500",
-    "image": fireTaoistP5260900Asset.url,
+    "image": fireTaoistP5260900Img,
     "className": "Taoist",
     "prices": [
       {
