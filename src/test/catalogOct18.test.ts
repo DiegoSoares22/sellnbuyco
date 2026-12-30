@@ -226,14 +226,17 @@ describe("December 30 catalog updates", () => {
     expect(ACCOUNTS.some((account) => account.title === "Perfect Ninja Account 111k Ninpo — 0 Jail")).toBe(false);
   });
   it.each([
-    ["acc-167", "Lv. 109 Shadow Archer", "270.100"],
-    ["acc-168", "Lv. 140 Hawk Archer", "270.400"],
-  ])("lists %s with its screenshot facts", (id, level, runePoints) => {
+    ["acc-167", "Lv. 109 Shadow Archer", "270.100", null],
+    ["acc-168", "Lv. 140 Hawk Archer", "270.400", "1 Jail"],
+  ])("lists %s with its screenshot facts and Jail", (id, level, runePoints, jail) => {
     const matches = ACCOUNTS.filter((account) => account.id === id);
     expect(matches).toHaveLength(1);
     expect(matches[0].className).toBe("Archer");
+    expect(matches[0].prices).toEqual([{ label: "Preço", value: "A negociar" }]);
     const items = matches[0].sections.flatMap((section) => section.items);
     expect(items).toContain(level);
     expect(items).toContain(`Rune Points: ${runePoints}`);
+    if (jail) expect(items).toContain(jail);
+    else expect(items.some((item) => /jail/i.test(item))).toBe(false);
   });
 });

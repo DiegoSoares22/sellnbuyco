@@ -53,3 +53,4 @@
 
 - [x] Remove acc-147 and add the two December 30 Archers; verify catalog, preview, detail and zoom.
 - [ ] Confirm prices and Jail counts for the two December 30 Archers with Diego.
+- [x] Add confirmed 1 Jail to the Hawk Archer (acc-168) listing and verify in the preview.

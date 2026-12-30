@@ -108,7 +108,8 @@ export const ACCOUNTS: AccountListing[] = [
         "items": [
           "Lv. 140 Hawk Archer",
           "475 BP · Mythsoul 648",
-          "Rune Points: 270.400"
+          "Rune Points: 270.400",
+          "1 Jail"
         ]
       },
       {
