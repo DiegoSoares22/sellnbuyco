@@ -1,5 +1,5 @@
-import shadowArcher270100Img from "@/assets/shadow-archer-270100.png.asset.json";
-import hawkArcher270400Img from "@/assets/hawk-archer-270400.png.asset.json";
+import shadowArcher270100Img from "@/assets/shadow-archer-270100.png";
+import hawkArcher270400Img from "@/assets/hawk-archer-270400.png";
 import archerP3224400Img from "@/assets/archer-p3-224400.png";
 import ninjaDawn572700Img from "@/assets/ninja-dawn-572700.png";
 import fireTaoistP5260900Img from "@/assets/fire-taoist-p5-260900.png";
@@ -55,7 +55,7 @@ export const ACCOUNTS: AccountListing[] = [
     "title": "Shadow Archer — Lv 109 — 270k Rune Points",
     "badge": "NOVO",
     "badgeColor": "bg-emerald-500",
-    "image": shadowArcher270100Img.url,
+    "image": shadowArcher270100Img,
     "className": "Archer",
     "prices": [
       {
@@ -94,7 +94,7 @@ export const ACCOUNTS: AccountListing[] = [
     "title": "Hawk Archer — Lv 140 — 270k Rune Points",
     "badge": "NOVO",
     "badgeColor": "bg-emerald-500",
-    "image": hawkArcher270400Img.url,
+    "image": hawkArcher270400Img,
     "className": "Archer",
     "prices": [
       {
