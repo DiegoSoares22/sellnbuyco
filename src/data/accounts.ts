@@ -1,3 +1,5 @@
+import shadowArcher270100Img from "@/assets/shadow-archer-270100.png.asset.json";
+import hawkArcher270400Img from "@/assets/hawk-archer-270400.png.asset.json";
 import archerP3224400Img from "@/assets/archer-p3-224400.png";
 import ninjaDawn572700Img from "@/assets/ninja-dawn-572700.png";
 import fireTaoistP5260900Img from "@/assets/fire-taoist-p5-260900.png";
@@ -27,7 +29,6 @@ import ninjaPerfectHolygrailP8Img from "@/assets/ninja-perfect-holygrail-p8.webp
 import ninjaHolygrailHwImg from "@/assets/ninja-holygrail-hw.webp";
 import ninjaHeavenwondersRetreatP8Img from "@/assets/ninja-heavenwonders-retreat-p8.jpg";
 import fireTaoistPerfect521kImg from "@/assets/fire-taoist-perfect-521k.webp";
-import ninjaPerfect111kNinpoImg from "@/assets/ninja-perfect-111k-ninpo.webp";
 import waterTaoistPerfectP5Img from "@/assets/water-taoist-perfect-p5-archives.webp";
 import ninjaPerfectStrikeCounterP8Img from "@/assets/ninja-perfect-strike-counter-p8.webp";
 import perfectPirateImg from "@/assets/perfect-pirate.webp";
@@ -49,6 +50,84 @@ export interface AccountListing {
 }
 
 export const ACCOUNTS: AccountListing[] = [
+  {
+    "id": "acc-167",
+    "title": "Shadow Archer — Lv 109 — 270k Rune Points",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": shadowArcher270100Img.url,
+    "className": "Archer",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 109 Shadow Archer",
+          "444 BP",
+          "Rune Points: 270.100"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 75.195 · Attack 48.633–49.963",
+          "P-Strike 288,60% · Break 308,4% · Anti-break 56,8%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Stone Crack: Max · 60/52/43",
+          "Twisted Note · Score 12.000",
+          "My Potency: 347.590"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acc-168",
+    "title": "Hawk Archer — Lv 140 — 270k Rune Points",
+    "badge": "NOVO",
+    "badgeColor": "bg-emerald-500",
+    "image": hawkArcher270400Img.url,
+    "className": "Archer",
+    "prices": [
+      {
+        "label": "Preço",
+        "value": "A negociar"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Destaques",
+        "items": [
+          "Lv. 140 Hawk Archer",
+          "475 BP · Mythsoul 648",
+          "Rune Points: 270.400"
+        ]
+      },
+      {
+        "title": "Atributos & Combate",
+        "items": [
+          "HP 89.151 · Attack 52.395–53.704 · Defense 32.503",
+          "P-Strike 125,80% · Break 335,5% · Anti-break 340,7%"
+        ]
+      },
+      {
+        "title": "Equipamentos, Runas & Progressão",
+        "items": [
+          "Steed +12 · Lineage Level 12",
+          "Skill Training: Total Score 81.000 · Grade 15 · Talent 4",
+          "Runas equipadas em Max"
+        ]
+      }
+    ]
+  },
   {
     "id": "acc-164",
     "title": "Archer Sacred Star P3 — 224k Rune Points — 0 Jail",
@@ -448,48 +527,7 @@ export const ACCOUNTS: AccountListing[] = [
       },
     ],
   },
-  {
-    id: "acc-147",
-    title: "Perfect Ninja Account 111k Ninpo — 0 Jail",
-    badge: "NOVO",
-    badgeColor: "bg-emerald-500",
-    image: ninjaPerfect111kNinpoImg,
-    className: "Ninja",
-    prices: [{ label: "Preço", value: "1400k CPs" }],
-    sections: [
-      {
-        title: "Destaques",
-        items: [
-          "Lv. 140 Sacred_Star_NinjaP8 · HolyGrail",
-          "HeavenWonders & Stun · Break ou Strike (on retreat)",
-          "Ninpo 111.139 (Ranking 1) · Ninpo Score 60.172",
-          "Rune Points: 540.700 · 19 runas amarelas e 5 azuis unbound · 25 amarelas credit · todas as azuis",
-          "Prince (Donation: 252.944.999.997 — Ranking 7)",
-          "0 Jail",
-        ],
-      },
-      {
-        title: "Atributos & Combate",
-        items: [
-          "HP 103.984 · Attack 65.047–68.753 · Defense 33.225",
-          "Break 270,1% · P-Strike 150,31% · Immunity 290,80%",
-          "Anti-break 76,0% · Block 30% · Blessed 57% · Detoxication 72%",
-          "Final P-Attack 13.350",
-          "Resistências Metal / Wood / Water / Fire: 80",
-        ],
-      },
-      {
-        title: "Equipamentos, Runas & Progressão",
-        items: [
-          "Gear unbound (exceto asas e montaria)",
-          "Relíquias +9: Silent Blade · StrikeBooster · DeadlySight · TortoiseBreaker · Healer · Sturdiness",
-          "Gates Lv.9 · Yutang Point Lv.12 · Dazhui Point Lv.11 · Weidao Point Lv.9",
-          "Asas: Golden Papilio (Fancy) · HolyWings · CelestialWings · Supreme",
-          "Sub-Classes: P9 100% · P9 100% · P9 100% · P9 100% · P8 100% · P7 100%",
-        ],
-      },
-    ],
-  },
+
   {
     id: "acc-146",
     title: "Perfect Fire Taoist 521k rune score — 0 Jail",

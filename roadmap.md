@@ -50,3 +50,6 @@
 
 - [x] Add the three December 24 screenshots (Archer 224.400, Dawn Ninja 572.700, Fire Taoist 260.900) and verify catalog, preview, detail and zoom.
 - [x] Confirm the three prices (A negociar) and the Dawn Ninja Jail (1 Jail) with Diego; verify in the preview.
+
+- [x] Remove acc-147 and add the two December 30 Archers; verify catalog, preview, detail and zoom.
+- [ ] Confirm prices and Jail counts for the two December 30 Archers with Diego.
