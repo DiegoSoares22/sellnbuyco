@@ -25,6 +25,7 @@ export type Database = {
           preco_2: string | null
           titulo: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           descricao?: string | null
@@ -55,6 +56,7 @@ export type Database = {
           reward_type: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           created_at?: string
@@ -80,6 +82,7 @@ export type Database = {
           method: string
           month: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           amount_cps: number
@@ -105,6 +108,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           created_at?: string
